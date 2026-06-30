@@ -1,0 +1,25 @@
+{
+  "mongo_uri": "mongodb://localhost:27017",
+  "mongo_db": "iot_db",
+  "mysql": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "secret",
+    "database": "iot_sql"
+  },
+  "collections": [
+    {
+      "collection": "sensor_data",
+      "table": "sensor_readings",
+      "id_field": "_id",
+      "query": {},
+      "columns": {
+        "device_id": "str",
+        "temperature": "float",
+        "humidity": "float",
+        "timestamp": "int"
+      }
+    }
+  ]
+}
